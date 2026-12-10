@@ -1,0 +1,13 @@
+#backend = "wal"
+#backend = "kmeans"
+backend = "fastresize"
+color_space = "lch"
+#color_space = "lab"
+palette = "dark"
+check_contrast = true
+
+[templates]
+kitty = { src = "kitty.conf", dst = "~/.config/dotfiles/kitty/themes/wallust_theme.conf"}
+cava = { src = "cava", dst = "~/.config/cava/config"}
+colors = { src = "colors.txt", dst = "~/.config/wallust/current_colors.txt"}
+colors_json = { src = "colors.json", dst = "~/.cache/wallust/colors.json" }

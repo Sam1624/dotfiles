@@ -1,0 +1,24 @@
+- defaults:
+    link:
+      relink: true
+      create: true
+
+- clean: ['~/.config']
+
+- link:
+    ~/.config/cava: cava
+    ~/.config/fastfetch: fastfetch
+    ~/.config/hypr: hypr
+    ~/.config/kitty: kitty
+    ~/.config/nvim: nvim
+    ~/.config/rofi: rofi
+    ~/.config/wallust: wallust
+    ~/.config/waypaper: waypaper
+    ~/.config/yazi: yazi
+    ~/.zshrc: zsh/.zshrc
+
+- shell:
+    - command: '[ -e ~/.config/quickshell ] || git clone https://github.com/Sam1624/kasumi ~/.config/quickshell'
+      description: Installing kasumi (Quickshell config) into ~/.config/quickshell
+      stdout: true
+      stderr: true

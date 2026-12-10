@@ -1,0 +1,8 @@
+hl.on("hyprland.start", function()
+	hl.exec_cmd("uwsm app -- /usr/lib/pam_kwallet_init")
+	hl.exec_cmd("uwsm app -- quickshell")
+	hl.exec_cmd("uwsm app -- clipse -listen")
+	hl.exec_cmd("uwsm app -- fcitx5")
+	hl.exec_cmd("uwsm app -- /usr/lib/polkit-kde-authentication-agent-1")
+	hl.exec_cmd([[uwsm app -- swayidle -w timeout 300 '~/.config/quickshell/scripts/lock.sh' before-sleep '~/.config/quickshell/scripts/lock.sh']])
+end)

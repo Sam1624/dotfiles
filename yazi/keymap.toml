@@ -1,0 +1,17 @@
+[mgr]
+# prepend_keymap = [
+#     { on = [ "g", "h" ], run = "cd ~", desc = "Go to home directory" },
+#     { on = [ "C" ],     run = "plugin chmod", desc = "Quick chmod" },
+#     { on = [ "T" ],     run = "shell kitty",  desc = "Open Kitty here" },
+# 	{ on = [ "H" ], 	run = "reveal", desc = "Show/hide hidden files"}
+# ]
+
+[[mgr.prepend_keymap]]
+on = "<C-k>"
+run = "shell kitty"
+desc = "Opens kitty terminal in current directory"
+
+[[mgr.prepend_keymap]]
+on = "<C-h>"
+run = "hidden toggle"
+desc = "Toggle hiden files"
