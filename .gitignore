@@ -41,3 +41,6 @@ __pycache__/
 wallust/current_colors.txt
 kitty/themes/wallust_theme.conf
 cava/config
+
+# README screenshots are the only images published
+!docs/screenshots/*.jpg
