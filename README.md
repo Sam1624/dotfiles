@@ -5,8 +5,8 @@
 [![dotbot](https://img.shields.io/badge/managed%20with-dotbot-orange)](https://github.com/anishathalye/dotbot)
 
 My Hyprland setup on Arch Linux. The shell (bar, dashboard, notifications, OSD,
-lock screen) lives in its own repository — **[kasumi](https://github.com/Sam1624/kasumi)**,
-see it for screenshots. These dotfiles hold everything around it, and the installer
+lock screen) lives in its own repository — **[kasumi](https://github.com/Sam1624/kasumi)** (more screenshots there).
+These dotfiles hold everything around it, and the installer
 pulls kasumi in automatically.
 
 ![fastfetch in kitty](docs/screenshots/fastfetch.jpg)
