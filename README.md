@@ -118,9 +118,36 @@ done
 Then pick a wallpaper once (skwd-wall, waypaper or `wallust run <image>`) so the generated
 colour files exist for kitty, cava and kasumi.
 
+## Updating
+
+`main` only moves when there is a new
+[release](https://github.com/Sam1624/dotfiles/releases), the notes there say what changed:
+
+```sh
+cd ~/.config/dotfiles
+git pull
+./install
+```
+
+kasumi is a separate repository and is
+[updated on its own](https://github.com/Sam1624/kasumi#updating).
+
 ## Things to adjust
 
-- **Monitors** — [`hypr/modules/monitors.lua`](hypr/modules/monitors.lua) is set up for my laptop (scale 1.25).
+- **Monitors** — [`hypr/modules/monitors.lua`](hypr/modules/monitors.lua) is set up for my laptop
+  (`eDP-1`, 144 Hz, scale 1.25), a TV over HDMI and a USB-C monitor, both mirroring the laptop.
+  The last block with an empty `output` covers any other screen. Run `hyprctl monitors all`
+  to see your outputs and modes, then replace the blocks with your own:
+
+  ```lua
+  hl.monitor({
+  	output = "HDMI-A-1",        -- name from hyprctl monitors all
+  	mode = "1920x1080@60",      -- or "preferred"
+  	position = "auto",          -- or "1536x0" to place it by hand
+  	scale = "1",
+  	-- mirror = "eDP-1",        -- uncomment to duplicate another screen
+  })
+  ```
 - **Keyboard layouts** — `us, ru` in [`hypr/modules/input.lua`](hypr/modules/input.lua).
 - **Images are not included.** Nothing here ships pictures, so point these at your own:
   - fastfetch logo — `logo.source` in [`fastfetch/config.jsonc`](fastfetch/config.jsonc)

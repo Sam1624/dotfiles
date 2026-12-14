@@ -42,5 +42,8 @@ wallust/current_colors.txt
 kitty/themes/wallust_theme.conf
 cava/config
 
+# Default shaders written by cava itself
+cava/shaders/
+
 # README screenshots are the only images published
 !docs/screenshots/*.jpg
