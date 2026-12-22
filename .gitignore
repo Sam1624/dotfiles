@@ -41,6 +41,8 @@ __pycache__/
 wallust/current_colors.txt
 kitty/themes/wallust_theme.conf
 cava/config
+# Written by the kasumi settings window
+hypr/kasumi-settings.lua
 
 # Default shaders written by cava itself
 cava/shaders/

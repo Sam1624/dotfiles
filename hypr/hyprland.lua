@@ -9,3 +9,6 @@ require("animations")
 require("input")
 require("binds")
 require("windowrules")
+
+-- Overrides written by the kasumi settings window (missing until it saves one)
+pcall(dofile, home .. "/.config/hypr/kasumi-settings.lua")

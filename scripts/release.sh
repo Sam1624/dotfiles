@@ -33,7 +33,8 @@ git merge-base --is-ancestor main dev || die "dev does not contain main, run: gi
 base=$(git rev-list --merges --parents dev | awk -v m="$main" '$3 == m { print $1; exit }')
 notes=$(mktemp)
 trap 'rm -f "$notes"' EXIT
-git log --reverse --no-merges --format='- %s' "${base:-$main}..dev" >"$notes"
+# chore: commits are housekeeping, users do not need them
+git log --reverse --no-merges --format='- %s' "${base:-$main}..dev" | { grep -vE '^- chore[:(!]' || true; } >"$notes"
 
 echo "Files changed since the last release:"
 git --no-pager diff --stat main dev

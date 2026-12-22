@@ -4,11 +4,6 @@ hl.layer_rule({
 	animation = "slide down",
 })
 
-hl.layer_rule({
-	match = { namespace = "rofi" },
-	blur = false,
-	animation = "slide top",
-})
 -- Quickshell animates its own panels; Hyprland's layer fade would fight it
 hl.layer_rule({
 	name = "quickshell-no-anim",
@@ -30,6 +25,15 @@ hl.window_rule({
 	match = { class = "flameshot" },
 	fullscreen = true,
 	workspace = "special:magic",
+})
+
+-- kasumi settings window (Quickshell FloatingWindow)
+hl.window_rule({
+	name = "kasumi-settings",
+	match = { class = "org.quickshell", title = "^kasumi$" },
+	float = true,
+	center = true,
+	size = { 1120, 740 },
 })
 
 hl.window_rule({

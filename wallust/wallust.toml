@@ -1,10 +1,11 @@
 #backend = "wal"
 #backend = "kmeans"
-backend = "fastresize"
+backend = "resized"
 color_space = "lch"
 #color_space = "lab"
 palette = "dark"
 check_contrast = true
+fallback_generator = "interpolate"
 
 [templates]
 kitty = { src = "kitty.conf", dst = "~/.config/dotfiles/kitty/themes/wallust_theme.conf"}
